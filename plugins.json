@@ -1,0 +1,24 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=mkvbase.site&sz=%size%",
+        "jarFileSize": 33162,
+        "fileHash": "sha256-830b2e833ab851a1ca2d0db8abdd3dcc86cd0e9cf50a01e75e1654ef802dd086",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/themagicianqwerty/MKVBase-Extension",
+        "fileSize": 11062,
+        "status": 3,
+        "authors": [
+            "MKVBase"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 1,
+        "internalName": "MKVBaseProvider",
+        "jarUrl": "https://raw.githubusercontent.com/themagicianqwerty/MKVBase-Extension/builds/MKVBaseProvider.jar",
+        "description": "Search content indexed by MKVBase",
+        "url": "https://raw.githubusercontent.com/themagicianqwerty/MKVBase-Extension/builds/MKVBaseProvider.cs3",
+        "name": "MKVBaseProvider",
+        "jarHash": "sha256-f3c90cd4f033769a868132cc86e1a700d8c23c83980248e61ce464a6dd67f872"
+    }
+]
